@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CourseHub — My Courses</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="nav-brand">Course<span>Hub</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="my-courses.html" class="active">My Courses</a></li>
+        <li><a href="add-course.html">Add Course</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <h1>My <span style="color: var(--highlight);">Courses</span></h1>
+      <p>All your enrolled courses for this semester at a glance.</p>
+    </div>
+
+    <section class="section">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.5rem; flex-wrap:wrap; gap:1rem;">
+        <div>
+          <h2 class="section-title" style="text-align:left; margin-bottom:0.2rem;">Semester <span>Courses</span></h2>
+          <p style="color:var(--text-muted); font-size:0.9rem;">Spring 2026 &nbsp;·&nbsp; 5 Courses &nbsp;·&nbsp; 17 Credit Hours</p>
+        </div>
+        <a href="add-course.html" class="btn btn-primary">+ Add New Course</a>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Course Name</th>
+              <th>Instructor</th>
+              <th>Credit Hours</th>
+              <th>Status</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>01</td>
+              <td><strong>Introduction to Programming</strong><br><small style="color:var(--text-muted);">CS101</small></td>
+              <td>Dr. Ahmed Hassan</td>
+              <td style="text-align:center;">3</td>
+              <td><span class="badge badge-green">✓ Completed</span></td>
+              <td>Final exam on May 10th. Review recursion chapters.</td>
+            </tr>
+            <tr>
+              <td>02</td>
+              <td><strong>Calculus I</strong><br><small style="color:var(--text-muted);">MATH101</small></td>
+              <td>Dr. Mona El-Sayed</td>
+              <td style="text-align:center;">4</td>
+              <td><span class="badge badge-blue">⟳ Ongoing</span></td>
+              <td>Weekly quizzes every Monday. Assignment 3 due next week.</td>
+            </tr>
+            <tr>
+              <td>03</td>
+              <td><strong>Internet Technology</strong><br><small style="color:var(--text-muted);">IT201</small></td>
+              <td>Dr. Heba Ibrahim</td>
+              <td style="text-align:center;">3</td>
+              <td><span class="badge badge-blue">⟳ Ongoing</span></td>
+              <td>HTML & CSS project due April 16. Focus on GitHub Pages.</td>
+            </tr>
+            <tr>
+              <td>04</td>
+              <td><strong>Data Structures</strong><br><small style="color:var(--text-muted);">CS201</small></td>
+              <td>Dr. Khaled Farouk</td>
+              <td style="text-align:center;">3</td>
+              <td><span class="badge badge-yellow">⚠ Pending</span></td>
+              <td>Lab sessions on Thursdays. Linked list assignment pending.</td>
+            </tr>
+            <tr>
+              <td>05</td>
+              <td><strong>Technical Writing</strong><br><small style="color:var(--text-muted);">ENG102</small></td>
+              <td>Dr. Sara Mostafa</td>
+              <td style="text-align:center;">2</td>
+              <td><span class="badge badge-green">✓ Completed</span></td>
+              <td>Report submitted. Awaiting final grade.</td>
+            </tr>
+            <tr>
+              <td>06</td>
+              <td><strong>Database Systems</strong><br><small style="color:var(--text-muted);">CS301</small></td>
+              <td>Dr. Omar Nabil</td>
+              <td style="text-align:center;">2</td>
+              <td><span class="badge badge-red">✗ Dropped</span></td>
+              <td>Dropped due to schedule conflict. Will retake in Fall 2026.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="margin-top:1.5rem; padding:1rem 1.2rem; background:var(--card-bg); border:1px solid var(--card-border); border-radius:var(--radius); display:inline-block;">
+        <strong>Total Enrolled Credit Hours:</strong> <span style="color:var(--highlight); font-size:1.1rem; font-weight:700;">17</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 CourseHub — Personal Course Organizer &nbsp;|&nbsp; <a href="contact.html">Contact Us</a></p>
+  </footer>
+
+</body>
+</html>

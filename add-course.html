@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CourseHub — Add Course</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="nav-brand">Course<span>Hub</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="my-courses.html">My Courses</a></li>
+        <li><a href="add-course.html" class="active">Add Course</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <h1>Add a <span style="color: var(--highlight);">New Course</span></h1>
+      <p>Fill in the details below to add a new course to your organizer.</p>
+    </div>
+
+    <section class="section">
+      <div class="form-container">
+        <h3 style="margin-bottom:1.5rem; color:var(--highlight); font-family:var(--font-display);">Course Details</h3>
+
+        <form action="#" method="post">
+          <div class="form-grid">
+
+            <div class="form-group full-width">
+              <label for="course-name">Course Name <span>*</span></label>
+              <input type="text" id="course-name" name="course_name" placeholder="e.g. Introduction to Programming" required />
+            </div>
+
+            <div class="form-group">
+              <label for="course-code">Course Code <span>*</span></label>
+              <input type="text" id="course-code" name="course_code" placeholder="e.g. CS101" required />
+            </div>
+
+            <div class="form-group">
+              <label for="instructor">Instructor Name <span>*</span></label>
+              <input type="text" id="instructor" name="instructor" placeholder="e.g. Dr. Ahmed Hassan" required />
+            </div>
+
+            <div class="form-group">
+              <label for="credit-hours">Credit Hours <span>*</span></label>
+              <select id="credit-hours" name="credit_hours" required>
+                <option value="" disabled selected>Select credit hours</option>
+                <option value="1">1 Hour</option>
+                <option value="2">2 Hours</option>
+                <option value="3">3 Hours</option>
+                <option value="4">4 Hours</option>
+                <option value="5">5 Hours</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="status">Course Status</label>
+              <select id="status" name="status">
+                <option value="ongoing">Ongoing</option>
+                <option value="completed">Completed</option>
+                <option value="pending">Pending</option>
+                <option value="dropped">Dropped</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="semester">Semester</label>
+              <input type="text" id="semester" name="semester" placeholder="e.g. Spring 2026" />
+            </div>
+
+            <div class="form-group">
+              <label for="schedule">Schedule / Time</label>
+              <input type="text" id="schedule" name="schedule" placeholder="e.g. Sun, Tue 10:00 AM" />
+            </div>
+
+            <div class="form-group full-width">
+              <label for="notes">Notes</label>
+              <textarea id="notes" name="notes" placeholder="Any reminders, exam dates, or important details about this course..."></textarea>
+            </div>
+
+            <div class="form-group form-submit full-width">
+              <button type="submit" class="btn-submit">✦ Add Course to My Organizer</button>
+            </div>
+
+          </div>
+        </form>
+      </div>
+
+      <p style="text-align:center; margin-top:1.5rem; color:var(--text-muted); font-size:0.88rem;">
+        Want to view your courses? <a href="my-courses.html" style="color:var(--highlight);">Go to My Courses →</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 CourseHub — Personal Course Organizer &nbsp;|&nbsp; <a href="contact.html">Contact Us</a></p>
+  </footer>
+
+</body>
+</html>
